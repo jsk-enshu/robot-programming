@@ -28,6 +28,10 @@ $ wget https://raw.githubusercontent.com/jsk-enshu/robot-programming/refs/tags/e
 
 ### AI TA の設定
 
+```{note}
+2026 年度の演習は終わり，AI TA のサーバーは止めた．この節は飛ばし，自分の AI (Codex・Antigravity・Claude Code) を使う ({doc}`tips/ai-agents`)．
+```
+
 演習では，演習資料をもとに質問に答える AI TA を使う．AI TA は上の `vcs import` で取ってきた演習資料を読むので，
 **ここで設定しておくと，この後のビルドでエラーが出たときに `ta fix` で聞ける．**
 演習のアンケートで登録した GitHub アカウントが必要である．
