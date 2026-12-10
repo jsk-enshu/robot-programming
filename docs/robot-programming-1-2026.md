@@ -939,6 +939,7 @@ $ export GOOGLE_API_KEY=発行したキー
 - 無料枠で送った画像・質問は，Google の製品の改善に使われる．人の顔や個人の物が写らないように向けること．
 - 金額は 0 として数える (`ri.vlm_total_cost` は増えない)．
 - `reasoning='none'` (既定) は，Google では `ri.ask` (gemini-3.8-flash) は `'low'`，`ri.point` (Robotics-ER) は `'minimal'` として送る (Gemini 3 は考えるのを止められず，gemini-3.8-flash は `'minimal'` も受け付けないため)．
+- Gemini API は 18 歳以上しか使えない ([規約](https://ai.google.dev/gemini-api/terms))．18 歳未満の人は `ri.ask`・`ri.point`・`vlm_navigate` を飛ばす (「チェックポイント: カメラ」は `ri.what_do_you_see` などで行える)．
 
 ### VLM に聞いて動く (言葉で目標を言う)
 
