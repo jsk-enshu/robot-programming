@@ -37,7 +37,7 @@ $ wget https://raw.githubusercontent.com/jsk-enshu/robot-programming/refs/tags/e
 演習のアンケートで登録した GitHub アカウントが必要である．
 
 ```{code-block} console
-$ curl -fsSL https://raw.githubusercontent.com/iory/ai-ta-for-student/main/install.sh | bash
+$ curl -fsSL https://raw.githubusercontent.com/jsk-enshu/ai-ta-for-student/main/install.sh | bash
 $ source ~/.bashrc    # zsh なら source ~/.zshrc
 $ ta login    # 表示されたコードを https://github.com/login/device に入力して承認する
 $ ta doctor   # ✓ と - だけで ✗ が無ければよい
@@ -129,7 +129,7 @@ AI TA の本体（`ta`）と AI TA への指示は `~/ros2_ws` の外に入っ�
 インストールのコマンドをもう一度実行すれば新しい版になり，キーと設定はそのまま残る．
 
 ```{code-block} console
-$ curl -fsSL https://raw.githubusercontent.com/iory/ai-ta-for-student/main/install.sh | bash
+$ curl -fsSL https://raw.githubusercontent.com/jsk-enshu/ai-ta-for-student/main/install.sh | bash
 $ source ~/.bashrc
 $ ta version
 ```

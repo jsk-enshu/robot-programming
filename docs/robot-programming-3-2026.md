@@ -212,7 +212,7 @@ $ source ~/ros2_ws/install/setup.bash
 `ta version` が `ai-ta-for-student 0.2.15` 以上ならよい．
 
 ```{code-block} console
-$ curl -fsSL https://raw.githubusercontent.com/iory/ai-ta-for-student/main/install.sh | bash
+$ curl -fsSL https://raw.githubusercontent.com/jsk-enshu/ai-ta-for-student/main/install.sh | bash
 $ source ~/.bashrc
 $ ta version
 ```
