@@ -89,6 +89,7 @@ sphinx:
       - custom-copybutton.js
       - reset-exercise-counter.js
       - reset-section-numbers.js
+      - mobile-sidebar-toggle.js
     html_theme_options:
       repository_url: https://github.com/jsk-enshu/robot-programming
       use_repository_button: false
