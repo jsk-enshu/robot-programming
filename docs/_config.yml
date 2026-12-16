@@ -41,6 +41,10 @@ sphinx:
     - sphinx_copybutton
     - sphinx_exercise
     - sphinxcontrib.images
+  # Sphinx 7.4 が本文だけの <script> を二重に書き出し，
+  # "THEBE_JS_URL has already been declared" になるのを防ぐ
+  local_extensions:
+    dedup_inline_js: _ext/
   config:
     # コピーボタンの設定：$とirteusgl$をプロンプトとして除外
     # sphinx-copybutton はこれを "^(" + ここ + ")(.*)" に埋め込み，2 番目のグループを
