@@ -1,0 +1,16 @@
+# Dependabot の設定
+#
+# バージョン更新の PR は出さない（open-pull-requests-limit: 0）．
+# セキュリティ更新の PR はこれまでどおり出る．
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/docs"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    ignore:
+      # jupyter-book 1.x は myst-parser<4 を要求し，myst-parser<4 は docutils<0.22 を要求する．
+      # docutils 0.22 以降に上げるには jupyter-book 1 から移行する必要がある（#624）．
+      # 移行したらこの ignore を外すこと．
+      - dependency-name: "docutils"
